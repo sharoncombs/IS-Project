@@ -1,0 +1,40 @@
+body {
+  background-color: #fff0f5;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+nav {
+  margin-bottom: 1.5rem;
+}
+
+.intro {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.places {
+  color: #704060;
+  margin: 20px 0;
+  padding: 16px;
+}
+
+.likes {
+  background-color: #fce4ec;
+  border-radius: 8px;
+  margin: 20px 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #704060;
+  font-family: Georgia, serif;
+}
+
+img,
+iframe {
+  max-width: 100%;
+}
